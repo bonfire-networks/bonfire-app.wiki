@@ -1,5 +1,5 @@
 
-## Some other possible automated test suites
+## Some possible automated test suites
 
 - [x] https://github.com/bonfire-networks/bonfire-app/issues/822 and https://verify.funfedi.dev/ (integration in progress)
 - [x] https://socialweb.coop/activitypub-testing/announcement/ (fixed outbox must use `OrderedCollection` and made note of #871 #872) 
