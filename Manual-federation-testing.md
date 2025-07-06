@@ -10,7 +10,7 @@ Tested & to test:
 - [x] Mobilizon
 - [x] Lemmy
 - [x] kbin
-- [x] piefed
+- [x] PieFed
 - [x] WriteFreely
 - [ ] Wordpress
 - [ ] Plume
@@ -19,4 +19,4 @@ Tested & to test:
 - [ ] Owncast
 - [x] BookWyrm
 - [ ] Takahē
-- [ ] Etc
+- [ ] Etc (please add more!)
