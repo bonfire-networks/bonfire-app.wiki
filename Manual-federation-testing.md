@@ -16,6 +16,6 @@ For more details see spreadsheet at https://docs.google.com/spreadsheets/d/1UPBp
 - [x] Castopod
 - [x] Funkwhale
 - [ ] Owncast
-- [ ] BookWyrm
+- [x] BookWyrm
 - [ ] Takahē
 - [ ] Etc
