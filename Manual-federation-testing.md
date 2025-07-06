@@ -10,11 +10,11 @@ For more details see spreadsheet at https://docs.google.com/spreadsheets/d/1UPBp
 - [x] Lemmy
 - [x] kbin
 - [x] piefed
-- [ ] WriteFreely
+- [x] WriteFreely
 - [ ] Wordpress
 - [ ] Plume
 - [x] Castopod
-- [ ] Funkwhale
+- [x] Funkwhale
 - [ ] Owncast
 - [ ] BookWyrm
 - [ ] Takahē
