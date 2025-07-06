@@ -1,5 +1,6 @@
 For more details see spreadsheet at https://docs.google.com/spreadsheets/d/1UPBpzc3KS-290HZkE7Vz9RQ-grNXbF3Z1Nj9hJQ9EsI/edit#gid=0
 
+Tested & to test:
 - [x] Mastodon 
 - [x] Misskey/etc
 - [x] Pixelfed
