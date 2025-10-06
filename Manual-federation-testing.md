@@ -8,6 +8,8 @@ Tested & to test:
 - [x] GoToSocial
 - [x] Peertube
 - [x] Mobilizon
+- [ ] https://gancio.org
+- [ ] https://gath.io
 - [x] Lemmy
 - [x] kbin
 - [x] PieFed
